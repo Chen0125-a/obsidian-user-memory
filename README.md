@@ -9,7 +9,7 @@
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-7C3AED?style=flat-square)](https://agentskills.io)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Dependencies](https://img.shields.io/badge/runtime-stdlib%20only-0EA5E9?style=flat-square)](#运行环境)
-[![Tests](https://img.shields.io/badge/tests-29%2F29%20passed-22C55E?style=flat-square)](#验证)
+[![Tests](https://img.shields.io/badge/tests-30%2F30%20passed-22C55E?style=flat-square)](#验证)
 [![License](https://img.shields.io/badge/license-MIT-0F172A?style=flat-square)](LICENSE)
 
 [快速开始](#快速开始) · [架构](#连续性架构) · [运行模式](#日常模式与完整模式) · [迁移恢复](#导出与恢复) · [安全边界](#隐私与安全边界) · [升级](#升级与版本)
@@ -227,11 +227,11 @@ python scripts/continuity.py restore --bundle <bundle> --target-vault <target-va
 
 ## 验证
 
-`v1.0.0` 发布候选在 Windows / Python 3.8 上完成：
+`v1.0.1` 在 Windows / Python 3.8 上完成：
 
 | 验证项 | 结果 |
 |---|---:|
-| Python 单元与 CLI 行为测试 | 29 / 29 通过 |
+| Python 单元与 CLI 行为测试 | 30 / 30 通过 |
 | Agent Skill 结构校验 | 通过 |
 | 11 个发布源文件与已安装源 SHA-256 | 一致 |
 | README 相对链接与 SVG XML | 通过 |
@@ -270,14 +270,14 @@ obsidian-user-memory/
 
 ## 升级与版本
 
-仓库版本使用 SemVer；主账本 schema、内存索引 schema 和协议代数拥有各自版本。`v1.0.0` 是独立仓库首个发布版本，不代表内部协议回退到第一代。
+仓库版本使用 SemVer；主账本 schema、内存索引 schema 和协议代数拥有各自版本。`v1.0.0` 是独立仓库首个发布版本，`v1.0.1` 收窄了凭据文件名识别的误报，不代表内部协议版本变化。
 
 升级时：
 
 1. 阅读 [`CHANGELOG.md`](CHANGELOG.md) 和 Release notes；
 2. 备份当前 Skill 源，但不要复制整个 Agent 配置目录；
 3. 更新仓库文件；
-4. 运行 29 项测试与 Skill 结构校验；
+4. 运行 30 项测试与 Skill 结构校验；
 5. 对真实 vault 先执行 `memory-health` 和 `verify`；
 6. schema 变化时先 dry-run，不手改指纹掩盖漂移；
 7. 在无旧聊天的新任务中复测规则、读取、写入和无变化回合。

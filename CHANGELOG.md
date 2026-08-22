@@ -2,6 +2,18 @@
 
 All notable changes to the standalone repository are documented here. The project follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-08-22
+
+### Fixed
+
+- Narrow credential-bearing filename detection so design-system files such as `token-architecture.md` and `html-token-validator.py` are not false positives.
+- Continue to block likely credential artifacts such as `github-token.txt`, `credentials.json`, `auth.json`, private keys, and high-confidence secret content.
+
+### Verification
+
+- 30 Python tests pass on Windows with Python 3.8.
+- A live two-root audit covering the user Codex and managed Agent Skill directories completes with no missing assets or security findings.
+
 ## [1.0.0] - 2026-08-22
 
 ### Added

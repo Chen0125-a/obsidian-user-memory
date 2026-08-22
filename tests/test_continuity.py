@@ -530,6 +530,26 @@ class ContinuityTests(unittest.TestCase):
             self.assertIn("forbidden-name", kinds)
             self.assertIn("high-confidence-secret", kinds)
 
+    def test_secret_scan_distinguishes_design_tokens_from_credential_artifacts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            write(base / "token-architecture.md", "Design token documentation only.")
+            write(base / "html-token-validator.py", "# Validates design tokens.")
+            write(base / "github-token.txt", "placeholder")
+            write(base / "credentials.json", "{}")
+
+            findings = self.mod.scan_for_secrets([base])
+            forbidden = {
+                Path(item["path"]).name
+                for item in findings
+                if item["kind"] == "forbidden-name"
+            }
+
+            self.assertNotIn("token-architecture.md", forbidden)
+            self.assertNotIn("html-token-validator.py", forbidden)
+            self.assertIn("github-token.txt", forbidden)
+            self.assertIn("credentials.json", forbidden)
+
     def test_skill_source_does_not_trigger_its_own_secret_scan(self):
         findings = self.mod.scan_for_secrets([Path(__file__).parents[1]])
         self.assertEqual(findings, [])

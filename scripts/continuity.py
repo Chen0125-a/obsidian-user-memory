@@ -56,7 +56,11 @@ SKIP_DIR_NAMES = {
 FORBIDDEN_NAME_PATTERNS = (
     re.compile(r"(?i)^\.env(?:\..*)?$"),
     re.compile(r"(?i)^auth\.json$"),
-    re.compile(r"(?i)(?:^|[._-])(token|secret|credential|cookies?)(?:[._-]|$)"),
+    re.compile(
+        r"(?i)^(?:.*[._-])?"
+        r"(?:tokens?|secrets?|credentials?|cookies?)"
+        r"(?:\.(?:json|ya?ml|toml|ini|txt|env|cfg|conf|sqlite|sqlite3))?$"
+    ),
     re.compile(r"(?i)\.(pem|key|pfx|p12|kdbx|sqlite|sqlite3)$"),
 )
 HIGH_CONFIDENCE_SECRET_PATTERNS = (
