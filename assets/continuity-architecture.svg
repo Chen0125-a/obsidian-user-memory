@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">Portable agent continuity architecture</title>
+  <desc id="desc">Obsidian is the canonical memory ledger. A lifecycle index gates selective context, agents receive routine or full context, native memory is only an optional verified mirror, and rules, skills, and migration bundles remain separate layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="0.56" stop-color="#111c35"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34d399"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#020617" flood-opacity="0.42"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#94a3b8"/></marker>
+    <marker id="authority" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a78bfa"/></marker>
+    <style>
+      .h1{font:700 42px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#f8fafc}.sub{font:400 20px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#a5b4fc}
+      .tag{font:700 13px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#e0e7ff;letter-spacing:1.4px}.label{font:700 24px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#f8fafc}
+      .body{font:400 16px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#cbd5e1}.small{font:400 14px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#94a3b8}
+      .line{stroke:#94a3b8;stroke-width:3;fill:none;marker-end:url(#arrow)}.auth{stroke:#a78bfa;stroke-width:4;fill:none;marker-end:url(#authority)}
+      .dash{stroke:#64748b;stroke-width:2;stroke-dasharray:8 8;fill:none}.card{fill:#101b30;stroke:#334155;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1600" height="980" rx="36" fill="url(#bg)"/>
+  <circle cx="1450" cy="70" r="250" fill="#7c3aed" opacity="0.13"/><circle cx="100" cy="920" r="290" fill="#0891b2" opacity="0.09"/>
+  <text x="82" y="78" class="h1">一套权威账本，四个独立层，所有成功状态都有证据</text>
+  <text x="84" y="118" class="sub">Canonical ledger · lifecycle gate · agent context · verified mirror · portable recovery</text>
+
+  <g filter="url(#shadow)">
+    <rect x="535" y="185" width="530" height="220" rx="34" fill="url(#core)"/>
+    <text x="585" y="230" class="tag">CANONICAL AUTHORITY</text>
+    <text x="585" y="279" class="label">Obsidian 用户主账本</text>
+    <text x="585" y="318" class="body">事实 · 偏好 · 决定 · 经验 · 当前交接 · 领域包</text>
+    <text x="585" y="350" class="body">稳定 ID · 来源 · 证据 · 范围 · 状态 · 复核日期</text>
+    <rect x="585" y="372" width="420" height="4" rx="2" fill="#ddd6fe" opacity="0.9"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="100" y="205" width="330" height="180" rx="26" class="card"/>
+    <rect x="100" y="205" width="9" height="180" rx="5" fill="url(#cyan)"/>
+    <text x="140" y="246" class="tag">BEHAVIOR LAYER</text><text x="140" y="289" class="label">自动加载规则</text>
+    <text x="140" y="325" class="body">语义合并 · 幂等 · 不覆盖原规则</text><text x="140" y="354" class="small">新任务中验证 autoload</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1170" y="205" width="330" height="180" rx="26" class="card"/>
+    <rect x="1491" y="205" width="9" height="180" rx="5" fill="url(#green)"/>
+    <text x="1210" y="246" class="tag">CAPABILITY LAYER</text><text x="1210" y="289" class="label">Skills 与来源清单</text>
+    <text x="1210" y="325" class="body">用户自有完整保存 · 托管项重装</text><text x="1210" y="354" class="small">系统与缓存不迁移</text>
+  </g>
+  <path d="M430 295H520" class="line"/><path d="M1070 295H1160" class="line"/>
+
+  <g filter="url(#shadow)">
+    <rect x="535" y="480" width="530" height="145" rx="28" class="card"/>
+    <rect x="535" y="480" width="530" height="8" rx="4" fill="url(#cyan)"/>
+    <text x="580" y="528" class="tag">LIFECYCLE GATE</text><text x="580" y="568" class="label">MEMORY_INDEX.json</text>
+    <text x="580" y="598" class="body">源 SHA-256 · 热/温/冷 · 复核日期 · 证据门槛 · 上下文预算</text>
+  </g>
+  <path d="M800 405V466" class="auth"/>
+
+  <g filter="url(#shadow)">
+    <rect x="125" y="705" width="390" height="175" rx="28" class="card"/>
+    <text x="168" y="748" class="tag">RUNTIME CONTEXT</text><text x="168" y="790" class="label">当前 Agent 任务</text>
+    <text x="168" y="825" class="body">日常：CURRENT + 热层 + 相关温层</text><text x="168" y="854" class="body">维护：完整读取 + 冲突/写入事务</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="605" y="705" width="390" height="175" rx="28" class="card"/>
+    <text x="648" y="748" class="tag">OPTIONAL MIRROR</text><text x="648" y="790" class="label">Agent 原生记忆</text>
+    <text x="648" y="825" class="body">只在文档化、可读写、真实回环后使用</text><text x="648" y="854" class="body">永不与 Obsidian 平级</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1085" y="705" width="390" height="175" rx="28" class="card"/>
+    <text x="1128" y="748" class="tag">PORTABLE RECOVERY</text><text x="1128" y="790" class="label">迁移包与恢复预演</text>
+    <text x="1128" y="825" class="body">白名单 · 凭据拦截 · 校验和 · 不覆盖</text><text x="1128" y="854" class="body">无旧聊天的新上下文验收</text>
+  </g>
+  <path d="M650 625C610 665 430 660 360 695" class="line"/>
+  <path d="M800 625V691" class="auth"/>
+  <path d="M950 625C990 665 1170 660 1240 695" class="line"/>
+  <path d="M605 792H530" class="auth"/>
+
+  <path d="M82 920H1518" class="dash"/>
+  <text x="82" y="952" class="small">权威方向始终从 Obsidian 出发。缺少可验证本地记忆时，状态是 degraded，不是假装同步成功。</text>
+</svg>

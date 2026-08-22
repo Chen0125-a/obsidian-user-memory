@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# User memory and migration artifacts
+AI协作-通用记忆包/
+MEMORY_INDEX.json
+bundle-manifest.json
+checksums.sha256
+HANDOFF.md
+continuity-bundle*/
+
+# Credentials and local state
+.env
+.env.*
+*.token
+token.txt
+cookies.txt
+cookies.json
+browser-profile/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portable Dual-Memory Continuity"
+  short_description: "Load and govern portable Obsidian memory safely"
+  default_prompt: "Use $obsidian-user-memory to health-check and selectively load my portable Obsidian memory, then synchronize only warranted durable changes."
